@@ -1,11 +1,9 @@
-html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gideon v. Wainwright (1963) | Landmark Supreme Court Case</title>
-  <!-- Editorial Fonts matching the inspiration layout -->
+  <title>Gideon v. Wainwright (1963) | Supreme Court Case</title>
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
@@ -42,10 +40,8 @@ html
       color: var(--text-dark);
       background-color: var(--bg-white);
       line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
     }
 
-    /* Left Vertical Accent Bar inspired by the reference */
     body::before {
       content: "";
       position: fixed;
@@ -57,7 +53,6 @@ html
       z-index: 1000;
     }
 
-    /* TOP NAVIGATION */
     header {
       background: var(--bg-white);
       border-bottom: 1px solid var(--border-dark);
@@ -82,8 +77,6 @@ html
       font-weight: 700;
       color: var(--accent-red);
       text-decoration: none;
-      letter-spacing: -0.5px;
-      white-space: nowrap;
     }
 
     .nav-links {
@@ -96,10 +89,7 @@ html
       text-decoration: none;
       color: var(--text-dark);
       font-size: 12px;
-      line-height: 1.35;
       font-weight: 500;
-      transition: color 0.2s;
-      display: block;
     }
 
     .nav-links a span {
@@ -113,12 +103,10 @@ html
       color: var(--accent-red);
     }
 
-    /* HERO SECTION */
     .hero {
-      position: relative;
-      height: 540px;
-      background: 
-        linear-gradient(to right, rgba(19, 28, 33, 0.85) 0%, rgba(19, 28, 33, 0.45) 55%, rgba(19, 28, 33, 0.25) 100%),
+      height: 520px;
+      background:
+        linear-gradient(to right, rgba(19, 28, 33, 0.9) 0%, rgba(19, 28, 33, 0.55) 100%),
         url('https://unsplash.com') center/cover no-repeat;
       display: flex;
       align-items: center;
@@ -133,7 +121,7 @@ html
     }
 
     .hero-content {
-      max-width: 560px;
+      max-width: 580px;
     }
 
     .eyebrow {
@@ -157,7 +145,6 @@ html
       font-size: 15px;
       color: #E0E6E9;
       margin-bottom: 26px;
-      max-width: 460px;
     }
 
     .btn-red {
@@ -171,16 +158,12 @@ html
       letter-spacing: 1.2px;
       padding: 10px 22px;
       border-radius: 2px;
-      border: none;
-      cursor: pointer;
-      transition: background 0.2s;
     }
 
     .btn-red:hover {
       background-color: var(--accent-red-hover);
     }
 
-    /* SPLIT ROW 1: OVERVIEW & KEY DATES / TIMELINE */
     .split-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -211,13 +194,12 @@ html
       font-size: 28px;
       line-height: 1.35;
       font-weight: 400;
-      margin-bottom: 32px;
+      margin-bottom: 24px;
     }
 
-    /* Accordion rows inside Dark Panel */
     .accordion-list {
       border-top: 1px solid var(--border-light);
-      margin-top: 24px;
+      margin-top: 28px;
     }
 
     .accordion-item {
@@ -249,14 +231,12 @@ html
       padding-bottom: 18px;
       font-size: 13.5px;
       color: var(--text-muted-light);
-      line-height: 1.65;
     }
 
     .accordion-item.active .accordion-content {
       display: block;
     }
 
-    /* Right Panel: Case Dossier & Milestones Grid (2x3 like reference) */
     .dossier-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -274,16 +254,12 @@ html
       font-size: 13px;
       font-weight: 600;
       margin-bottom: 6px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
     }
 
     .dossier-desc {
       font-size: 13px;
       color: var(--text-dark);
       margin-bottom: 6px;
-      line-height: 1.45;
     }
 
     .dossier-meta {
@@ -291,7 +267,6 @@ html
       color: var(--text-muted-dark);
     }
 
-    /* MIDDLE MOSAIC SECTION */
     .mosaic-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -324,7 +299,6 @@ html
       font-family: var(--font-serif);
       font-size: 26px;
       font-weight: 400;
-      line-height: 1.3;
       margin-bottom: 16px;
     }
 
@@ -345,11 +319,9 @@ html
 
     .mosaic-white-card h3 {
       font-family: var(--font-serif);
-      font-size: 24px;
+      font-size: 23px;
       font-weight: 400;
-      line-height: 1.25;
       margin-bottom: 12px;
-      color: var(--text-dark);
     }
 
     .mosaic-white-card p {
@@ -359,8 +331,8 @@ html
     }
 
     .mosaic-right-photo {
-      background: 
-        linear-gradient(to top, rgba(19, 28, 33, 0.7), rgba(19, 28, 33, 0.15)),
+      background:
+        linear-gradient(to top, rgba(19, 28, 33, 0.78), rgba(19, 28, 33, 0.2)),
         url('https://unsplash.com') center/cover no-repeat;
       min-height: 540px;
       display: flex;
@@ -370,14 +342,13 @@ html
     }
 
     .photo-caption {
-      max-width: 420px;
+      max-width: 440px;
       font-size: 13px;
       color: #E5ECEF;
       border-left: 2px solid var(--accent-red);
       padding-left: 14px;
     }
 
-    /* BOTTOM FEATURE ROW (3/4 Image + 1/4 Quote Card) */
     .bottom-feature {
       display: grid;
       grid-template-columns: 3fr 1fr;
@@ -385,7 +356,7 @@ html
 
     .feature-wide-photo {
       background:
-        linear-gradient(to right, rgba(19, 28, 33, 0.82), rgba(19, 28, 33, 0.35)),
+        linear-gradient(to right, rgba(19, 28, 33, 0.88), rgba(19, 28, 33, 0.5)),
         url('https://unsplash.com') center/cover no-repeat;
       min-height: 360px;
       padding: 56px 64px;
@@ -422,338 +393,56 @@ html
     }
 
     .feature-side-card .eyebrow {
-Use code with caution.
-color: var(--text-muted-dark);
-font-size: 10px;
-}
-.feature-side-card h3 {
-font-family: var(--font-serif);
-color: var(--accent-red);
-font-size: 22px;
-font-weight: 600;
-line-height: 1.3;
-margin-bottom: 20px;
-}
-/* FULL TEXT MODAL / EXPANDABLE OPINION SECTION */
-.opinion-section {
-background-color: var(--bg-offwhite);
-padding: 72px 64px;
-border-top: 1px solid var(--border-dark);
-}
-.opinion-container {
-max-width: 1180px;
-margin: 0 auto;
-}
-.opinion-header {
-display: flex;
-justify-content: space-between;
-align-items: flex-end;
-margin-bottom: 32px;
-flex-wrap: wrap;
-gap: 16px;
-}
-.opinion-header h2 {
-font-family: var(--font-serif);
-font-size: 34px;
-font-weight: 400;
-}
-.tabs {
-display: flex;
-gap: 8px;
-flex-wrap: wrap;
-}
-.tab-btn {
-background: var(--bg-white);
-border: 1px solid var(--border-dark);
-padding: 8px 16px;
-font-size: 12px;
-font-weight: 500;
+      color: var(--text-muted-dark);
+      font-size: 10px;
+    }
+
+    .feature-side-card h3 {
+      font-family: var(--font-serif);
+      color: var(--accent-red);
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .opinion-section {
+      background-color: var(--bg-offwhite);
+      padding: 72px 64px;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .opinion-container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .opinion-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .opinion-header h2 {font-weight: 500;
 cursor: pointer;
 color: var(--text-dark);
-transition: all 0.2s;
-}
-.tab-btn.active {
-background: var(--bg-dark);
-color: #FFFFFF;
-border-color: var(--bg-dark);
-}
-.tab-panel {
-display: none;
-background: var(--bg-white);
-padding: 40px;
-border: 1px solid var(--border-dark);
-font-size: 14.5px;
-line-height: 1.8;
-color: #2B343B;
-}
-.tab-panel.active {
-display: block;
-}
-.tab-panel h3 {
-font-family: var(--font-serif);
-font-size: 24px;
-margin-bottom: 14px;
-color: var(--bg-dark);
-}
-.tab-panel p {
-margin-bottom: 16px;
-}
-.court-dialogue {
-background: #F4F6F8;
-border-left: 3px solid var(--accent-red);
-padding: 18px 22px;
-margin: 20px 0;
-font-size: 13.5px;
-}
-.court-dialogue p {
-margin-bottom: 10px;
-}
-.court-dialogue p:last-child {
-margin-bottom: 0;
-}
-/* FOOTER & MLA WORKS CITED */
-footer {
-background-color: var(--bg-darker);
-color: var(--text-muted-light);
-padding: 72px 64px 40px;
-font-size: 12px;
-}
-.footer-inner {
-max-width: 1260px;
-margin: 0 auto;
-}
-.footer-grid {
-display: grid;
-grid-template-columns: 1.2fr 1fr 1fr 2fr;
-gap: 40px;
-padding-bottom: 48px;
-border-bottom: 1px solid var(--border-light);
-}
-.footer-col h4 {
-color: #FFFFFF;
-font-size: 11px;
-text-transform: uppercase;
-letter-spacing: 1.2px;
-margin-bottom: 14px;
-font-weight: 600;
-}
-.footer-col ul {
-list-style: none;
-}
-.footer-col ul li {
-margin-bottom: 8px;
-line-height: 1.5;
-}
-.footer-col a {
-color: var(--text-muted-light);
-text-decoration: none;
-transition: color 0.2s;
-}
-.footer-col a:hover {
-color: #FFFFFF;
-}
-/* Strict MLA Hanging Indent Styling */
-.mla-list {
-list-style: none;
-}
-.mla-item {
-padding-left: 28px;
-text-indent: -28px;
-margin-bottom: 14px;
-line-height: 1.65;
-color: #CBD5DA;
-font-size: 12px;
-word-break: break-word;
-}
-.mla-item a {
-color: #93C5FD;
-text-decoration: underline;
-}
-.footer-bottom {
-padding-top: 24px;
-display: flex;
-justify-content: space-between;
-flex-wrap: wrap;
-gap: 12px;
-font-size: 11px;
-color: #7D8B93;
-}
-/* RESPONSIVE DESIGN */
-@media (max-width: 1024px) {
-.split-grid,
-.mosaic-grid,
-.bottom-feature {
-grid-template-columns: 1fr;
-}
-.footer-grid {
-grid-template-columns: 1fr 1fr;
-}
-.nav-links {
-display: none;
-}
-}
-@media (max-width: 640px) {
-.panel-dark, .panel-light, .opinion-section, footer, .feature-wide-photo {
-padding: 44px 24px;
-}
-.mosaic-left {
-grid-template-columns: 1fr;
-}
-.mosaic-dark-card {
-grid-row: auto;
-}
-.dossier-grid, .footer-grid {
-grid-template-columns: 1fr;
-}
-.hero h1 {
-font-size: 34px;
-}
 }
 
+      font-family: var(--font-serif);
+      font-size: 34px;
+      font-weight: 400;
+    }
 
-Gideon v. Wainwright
-• Case Facts & BackgroundBay County, Florida
-• Procedural HistoryLower Courts to SCOTUS
-• Supreme Court Ruling9–0 Unanimous Decision
-• Opinion & PrecedentOverruling Betts v. Brady
-• MLA BibliographyPrimary & Legal Sources
-372 U.S. 335 (1963) • U.S. Supreme Court • Washington, D.C.
-The Right to Counsel in State Criminal Trials
-How Clarence Earl Gideon’s handwritten petition established that the Sixth Amendment guarantees court-appointed legal representation to indigent defendants across the United States.
-Explore Case Brief
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
 
-Overview & Constitutional Issue
-
-“Any person haled into court, who is too poor to hire a lawyer, cannot be assured a fair trial unless counsel is provided for him.”
-Clarence Earl Gideon was an unlikely constitutional hero—a man with an eighth-grade education who had spent much of his early adult life as a drifter. Charged with breaking and entering a poolroom with intent to commit a misdemeanor (a felony under Florida law), he appeared in court without funds or an attorney.
-The Constitutional Issue (Betts v. Brady Reconsidered)
-+
-
-
-A prior Supreme Court decision, Betts v. Brady, 316 U.S. 455 (1942), held that refusing to appoint counsel for an indigent felony defendant in state court did not necessarily violate the Due Process Clause of the Fourteenth Amendment unless "special circumstances" existed. The Supreme Court granted Gideon's writ of certiorari to decide whether Betts should be reconsidered.
-
-
-
-
-Self-Representation at Trial
-+
-
-
-After the trial judge denied his request, Gideon represented himself before a jury as well as could be expected of a layman: he delivered an opening statement, cross-examined the State’s witnesses, presented witnesses in his own defense, declined to testify himself, and argued his innocence. Despite his efforts, he was convicted and sentenced to five years in state prison.
-
-
-
-
-Habeas Corpus & Handwritten Petition
-+
-
-
-From prison, Gideon filed a petition for a writ of habeas corpus in the Florida Supreme Court, which denied all relief without an opinion. He then mailed a handwritten petition in forma pauperis to the U.S. Supreme Court, which appointed future Justice Abe Fortas to represent him.
-
-
-
-Case Dossier & Procedural Record
-
-
-Parties & Citation →
-Clarence Earl Gideon (Petitioner) v. Louie L. Wainwright, Director, Division of Corrections (Respondent).
-Docket No. 155 • 372 U.S. 335
-Lower Courts →
-Bay County Circuit Court (14th Judicial Circuit of Florida) and the Supreme Court of Florida.
-Florida law limited appointed counsel to capital offenses
-Argued & Decided →
-Argued on January 15, 1963, and unanimously decided on March 18, 1963, in Washington, D.C.
-Supreme Court of the United States
-Unanimous 9–0 Ruling →
-Reversed and remanded. The Court unanimously overruled Betts v. Brady.
-Opinion by Justice Hugo Black
-Concurring Opinions →
-Justices William O. Douglas, Tom C. Clark, and John M. Harlan II each authored concurring opinions.
-Joined by Warren, Brennan, Stewart, White & Goldberg
-Constitutional Provisions →
-Sixth Amendment Right to Counsel incorporated to the states via the Fourteenth Amendment Due Process Clause.
-Fundamental right essential to a fair trial
-
-
-The Holding
-Overruling Betts v. Brady
-The Sixth Amendment’s guarantee of counsel is a fundamental right essential to a fair trial and applies to state courts through the Fourteenth Amendment.
-Read Opinion Excerpts
-Trial Transcript
-“The United States Supreme Court says I am entitled to be represented by Counsel.”
-Gideon’s direct reply in Bay County Circuit Court when denied a public defender.
-View Colloquy
-
-
-Washington, D.C. • March 18, 1963: Justice Hugo Black, who had originally dissented in Betts v. Brady twenty-one years earlier, delivered the landmark opinion for a unanimous Court.
-
-Justice Black’s Majority Reasoning
-“Lawyers in criminal courts are necessities, not luxuries.”
-In our adversary system of criminal justice, governments spend vast sums to hire prosecutors, and defendants with money hire the strongest defense attorneys available. Ensuring equal justice before impartial courts cannot happen when a poor defendant must face accusers alone without legal counsel.
-Works Cited
-MLA 9th Edition Bibliography & Court Archives
-View Citations
-Primary Record
-Case Opinion & Trial Transcript
-
-
-Syllabus & Facts
-Courtroom Colloquy
-Betts v. Brady Comparison
-
-Supreme Court Syllabus (372 U.S. 335)
-Charged in a Florida state court with a noncapital felony, Gideon appeared without funds or counsel and asked the judge to appoint an attorney. The court denied his request because state law permitted appointed counsel for indigent defendants only in capital cases.
-After representing himself before a jury, Gideon was found guilty and sentenced to five years in state prison. Both the Bay County Circuit Court and the Florida Supreme Court denied relief before the U.S. Supreme Court unanimously reversed and remanded the conviction on March 18, 1963.
-Exchange in the Bay County Circuit Court
-The Court: “Mr. Gideon, I am sorry, but I cannot appoint Counsel to represent you in this case. Under the laws of the State of Florida, the only time the Court can appoint Counsel to represent a Defendant is when that person is charged with a capital offense.”
-The Defendant: “The United States Supreme Court says I am entitled to be represented by Counsel.”
-Although Gideon cross-examined witnesses, called his own defense witnesses, and argued his innocence to the jury, the Supreme Court held that a fair trial in an adversarial system requires trained legal representation.
-Why the Court Overruled Betts v. Brady (1942)
-In Betts v. Brady (316 U.S. 455), an indigent defendant charged with robbery in Maryland was denied appointed counsel because local practice restricted appointments to murder and rape cases. The 1942 Court treated due process as a flexible standard that did not require counsel in every felony prosecution.
-Writing for the unanimous 1963 Court, Justice Black observed that the facts of Gideon and Betts were nearly identical—and concluded that Betts had broken from earlier precedent recognizing the Sixth Amendment right to counsel as fundamental and obligatory on the states under the Fourteenth Amendment.
-Case Summary
-• Case: Gideon v. Wainwright
-• Citation: 372 U.S. 335 (1963)
-• Argued: January 15, 1963
-• Decided: March 18, 1963
-• Location: Washington, D.C.
-Key Figures
-• Clarence Earl Gideon (Petitioner)
-• Louie L. Wainwright (Respondent)
-• Justice Hugo Black (Majority)
-• Justices Douglas, Clark & Harlan (Concurrences)
-Navigation
-• Overview & Issue
-• Procedural History
-• Unanimous Holding
-• Opinion Excerpts
-Works Cited (MLA Format)
-• “Facts and Case Summary - Gideon v. Wainwright.” United States Courts, Administrative Office of the U.S. Courts, www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/sixth-amendment-activities/gideon-v-wainwright/facts-and-case-summary-gideon-v-wainwright.
-• “Gideon v. Wainwright.” Evolution of Justice in Florida, Supreme Court of Florida, supremecourt.flcourts.gov/the-court/library/Evolution-of-Justice-in-Florida/Gideon-v.-Wainwright.
-• “Gideon v. Wainwright (1963).” Supreme Court Cases Library, National Constitution Center, constitutioncenter.org/the-constitution/supreme-court-case-library/gideon-v-wainwright.
-• United States, Supreme Court. Gideon v. Wainwright. 18 Mar. 1963. Justia US Supreme Court Center, vol. 372, p. 335, supreme.justia.com/cases/federal/us/372/335/.
-Constitutional Law Archive • Sixth & Fourteenth Amendments
-Formatted in MLA 9th Edition
-
-
-function toggleAccordion(btn) {
-const item = btn.parentElement;
-const isActive = item.classList.contains('active');
-document.querySelectorAll('.accordion-item').forEach(el => el.classList.remove('active'));
-if (!isActive) {
-item.classList.add('active');
-}
-}
-function openTab(evt, tabId) {
-document.querySelectorAll('.tab-panel').forEach(panel => panel.classList.remove('active'));
-document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
-document.getElementById(tabId).classList.add('active');
-evt.currentTarget.classList.add('active');
-}
-
-
-
-### What’s Included
-* **Exact Layout & Aesthetic Match:** Mirrors your Pinterest reference with the crimson left border stripe, sticky white top navigation bar, full-width dark overlay hero, alternating slate-charcoal (`#1B262C`) and crisp white split grids, crimson pill buttons, and dark multi-column footer.
-* **Complete Case Content:** Includes all of your notes—Gideon's background, the Bay County Circuit Court trial, the Florida Supreme Court habeas corpus petition, the *Betts v. Brady* comparison, Justice Black's majority reasoning, and the concurring justices.
-* **MLA 9th Editi
+    .tab-btn {
+      background: var(--bg-white);
+      border: 1px solid var(--border-dark);
+      padding: 8px 16px;
+      font-size: 12px;
