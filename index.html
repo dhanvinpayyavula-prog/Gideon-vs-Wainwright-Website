@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gideon v. Wainwright (1963) | Landmark Supreme Court Case</title>
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-dark: #1B262C;
@@ -92,14 +92,14 @@
     .nav-links a:hover { color: var(--accent-red); }
 
     .hero {
-      height: 520px;
+      min-height: 520px;
       background: linear-gradient(135deg, #131C21 0%, #24343D 55%, #1B262C 100%);
       display: flex;
       align-items: center;
       color: var(--text-light);
     }
 
-    .hero-inner { max-width: 1320px; width: 100%; margin: 0 auto; padding: 0 40px; }
+    .hero-inner { max-width: 1320px; width: 100%; margin: 0 auto; padding: 72px 40px; }
     .hero-content { max-width: 580px; }
     .eyebrow {
       font-size: 11px;
@@ -306,68 +306,78 @@
     .tab-panel p { margin-bottom: 16px; }
     .court-dialogue {
       background: #F4F6F8;
-border-left: 3px solid var(--accent-red);
-padding: 18px 22px;
-margin: 20px 0;
-font-size: 13.5px;
-}
-.court-dialogue p { margin-bottom: 10px; }
-.court-dialogue p:last-child { margin-bottom: 0; }
-footer {
-background-color: var(--bg-darker);
-color: var(--text-muted-light);
-padding: 72px 64px 40px;
-font-size: 12px;
-}
-.footer-inner { max-width: 1260px; margin: 0 auto; }
-.footer-grid {
-display: grid;
-grid-template-columns: 1.2fr 1fr 1fr 2fr;
-gap: 40px;
-padding-bottom: 48px;
-border-bottom: 1px solid var(--border-light);
-}
-.footer-col h4 {
-color: #FFFFFF;
-font-size: 11px;
-text-transform: uppercase;
-letter-spacing: 1.2px;
-margin-bottom: 14px;
-font-weight: 600;
-}
-.footer-col ul { list-style: none; }
-.footer-col ul li { margin-bottom: 8px; line-height: 1.5; }
-.footer-col a { color: var(--text-muted-light); text-decoration: none; }
-.footer-col a:hover { color: #FFFFFF; }
-.mla-list { list-style: none; }
-.mla-item {
-padding-left: 28px;
-text-indent: -28px;
-margin-bottom: 14px;
-line-height: 1.65;
-color: #CBD5DA;
-font-size: 12px;
-word-break: break-word;
-}
-.mla-item a { color: #93C5FD; text-decoration: underline; }
-.footer-bottom {
-padding-top: 24px;
-display: flex;
-justify-content: space-between;
-flex-wrap: wrap;
-gap: 12px;
-font-size: 11px;
-color: #7D8B93;
-}
-@media (max-width: 1024px) {
-.split-grid, .mosaic-grid, .bottom-feature { grid-template-columns: 1fr; }
-.footer-grid { grid-template-columns: 1fr 1fr; }
-.nav-links { display: none; }
-}
-@media (max-width: 640px) {
-.panel-dark, .panel-light, .opinion-section, footer, .feature-wide-photo { padding: 44px 24px; }
-.mosaic-left { grid-template-columns: 1fr; }
-.mosaic-dark-card { grid-row: auto; }
-.dossier-grid, .footer-grid { grid-template-columns: 1fr; }
-.hero h1 { font-size: 34px; }
-}
+      border-left: 3px solid var(--accent-red);
+      padding: 18px 22px;
+      margin: 20px 0;
+      font-size: 13.5px;
+    }
+    .court-dialogue p { margin-bottom: 10px; }
+    .court-dialogue p:last-child { margin-bottom: 0; }
+
+    footer {
+      background-color: var(--bg-darker);
+      color: var(--text-muted-light);
+      padding: 72px 64px 40px;
+      font-size: 12px;
+    }
+    .footer-inner { max-width: 1260px; margin: 0 auto; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr 2fr;
+      gap: 40px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .footer-col h4 {
+      color: #FFFFFF;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 8px; line-height: 1.5; }
+    .footer-col a { color: var(--text-muted-light); text-decoration: none; }
+    .footer-col a:hover { color: #FFFFFF; }
+    .mla-list { list-style: none; }
+    .mla-item {
+      padding-left: 28px;
+      text-indent: -28px;
+      margin-bottom: 14px;
+      line-height: 1.65;
+      color: #CBD5DA;
+      font-size: 12px;
+      word-break: break-word;
+    }
+    .mla-item a { color: #93C5FD; text-decoration: underline; }
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 11px;
+      color: #7D8B93;
+    }
+
+    @media (max-width: 1024px) {
+      .split-grid, .mosaic-grid, .bottom-feature { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 640px) {
+      .panel-dark, .panel-light, .opinion-section, footer, .feature-wide-photo { padding: 44px 24px; }
+      .hero-inner, .nav-container { padding-left: 24px; padding-right: 24px; }
+      .mosaic-left { grid-template-columns: 1fr; }
+      .mosaic-dark-card { grid-row: auto; }
+      .dossier-grid, .footer-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 34px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Body markup was not included in the original upload. -->
+</body>
+</html>
