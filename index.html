@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gideon v. Wainwright (1963) | Landmark Supreme Court Case</title>
+  <meta name="description" content="Gideon v. Wainwright, 372 U.S. 335 (1963): the unanimous Supreme Court decision guaranteeing the right to counsel for defendants who cannot afford a lawyer." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -40,6 +41,7 @@
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
+    section[id] { scroll-margin-top: 80px; }
 
     body::before {
       content: "";
@@ -50,6 +52,11 @@
       height: 100vh;
       background-color: var(--accent-red);
       z-index: 1000;
+    }
+
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent-red);
+      outline-offset: 2px;
     }
 
     header {
@@ -178,6 +185,8 @@
       text-align: left;
     }
     .accordion-btn:hover { color: #FF8A9B; }
+    .accordion-btn .icon { font-size: 18px; line-height: 1; transition: transform 0.2s; }
+    .accordion-item.active .accordion-btn .icon { transform: rotate(45deg); }
     .accordion-content {
       display: none;
       padding-bottom: 18px;
@@ -185,6 +194,7 @@
       color: var(--text-muted-light);
       line-height: 1.65;
     }
+    .accordion-content p + p { margin-top: 10px; }
     .accordion-item.active .accordion-content { display: block; }
 
     .dossier-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 32px; margin-top: 24px; }
@@ -214,6 +224,8 @@
       justify-content: flex-end;
       color: #FFFFFF;
     }
+    .mosaic-photo-1 .eyebrow { color: #E5ECEF; margin-bottom: 8px; }
+    .mosaic-photo-1 p { font-family: var(--font-serif); font-size: 22px; line-height: 1.3; }
     .mosaic-dark-card {
       background-color: var(--bg-dark);
       color: var(--text-light);
@@ -226,6 +238,7 @@
       grid-row: span 2;
       border-left: 1px solid var(--border-light);
     }
+    .mosaic-dark-card .eyebrow { color: var(--text-muted-light); }
     .mosaic-dark-card h3 {
       font-family: var(--font-serif);
       font-size: 26px;
@@ -242,6 +255,7 @@
       justify-content: center;
       border-top: 1px solid var(--border-dark);
     }
+    .mosaic-white-card .eyebrow { color: var(--text-muted-dark); }
     .mosaic-white-card h3 {
       font-family: var(--font-serif);
       font-size: 23px;
@@ -330,6 +344,7 @@
       background: var(--bg-white);
       border: 1px solid var(--border-dark);
       padding: 8px 16px;
+      font-family: var(--font-sans);
       font-size: 12px;
       font-weight: 500;
       cursor: pointer;
@@ -418,11 +433,261 @@
       .mosaic-left { grid-template-columns: 1fr; }
       .mosaic-dark-card { grid-row: auto; }
       .dossier-grid, .footer-grid { grid-template-columns: 1fr; }
+      .tab-panel { padding: 24px; }
       .hero h1 { font-size: 34px; }
     }
   </style>
 </head>
 <body>
-  <!-- Page markup (header, hero, sections, footer) goes here. -->
+
+  <header>
+    <div class="nav-container">
+      <a href="#top" class="brand">Gideon v. Wainwright</a>
+      <ul class="nav-links">
+        <li><a href="#overview">The Case<span>At a glance</span></a></li>
+        <li><a href="#gideon">Clarence Gideon<span>The man behind the case</span></a></li>
+        <li><a href="#ruling">The Ruling<span>Unanimous decision</span></a></li>
+        <li><a href="#opinion">The Opinion<span>Reasoning and testimony</span></a></li>
+        <li><a href="#sources">Sources<span>Bibliography</span></a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <span class="eyebrow">372 U.S. 335 (1963)</span>
+          <h1>No one too poor to have a fair trial</h1>
+          <p>In 1963, a unanimous Supreme Court ruled that a defendant too poor to hire a lawyer cannot be assured a fair trial unless counsel is provided.</p>
+          <a href="#overview" class="btn-red">Explore the case</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="split-grid" id="overview">
+      <div class="panel-dark">
+        <span class="eyebrow">The Case</span>
+        <h2 class="serif-lead">A handwritten petition that changed American criminal justice</h2>
+        <p class="panel-intro">Clarence Earl Gideon was charged with a felony in Florida, asked for a lawyer he could not afford, and was refused. He then took his case to the Supreme Court of the United States.</p>
+
+        <div class="accordion-list">
+          <div class="accordion-item active">
+            <button class="accordion-btn" aria-expanded="true">Procedure <span class="icon">+</span></button>
+            <div class="accordion-content">
+              <p><strong>Lower court:</strong> Bay County Circuit Court, Fourteenth Judicial Circuit of Florida.</p>
+              <p>The trial judge denied Gideon's request for a court-appointed attorney because, under Florida law, counsel could only be appointed for a poor defendant charged with a capital offense. The Florida Supreme Court agreed with the trial court and denied all relief.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false">The Issue <span class="icon">+</span></button>
+            <div class="accordion-content">
+              <p>An earlier decision, <em>Betts v. Brady</em>, 316 U.S. 455 (1942), held that refusing to appoint counsel for a poor defendant charged with a felony in state court did not necessarily violate the Due Process Clause of the Fourteenth Amendment.</p>
+              <p>The Court granted Gideon's petition for a writ of certiorari, meaning it agreed to hear the case and review the lower court's decision, to determine whether <em>Betts</em> should be reconsidered.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false">The Ruling <span class="icon">+</span></button>
+            <div class="accordion-content">
+              <p>Reversed and remanded. The Court unanimously overruled <em>Betts v. Brady</em>.</p>
+              <p>Justice Black, who had dissented in <em>Betts</em>, wrote the opinion of the Court. Justices Douglas, Clark, and Harlan each wrote concurring opinions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-light">
+        <span class="eyebrow">Case Dossier</span>
+        <h2 class="serif-lead">Key facts</h2>
+        <div class="dossier-grid">
+          <div class="dossier-item">
+            <div class="dossier-title">Petitioner</div>
+            <p class="dossier-desc">Clarence Earl Gideon</p>
+            <span class="dossier-meta">The defendant</span>
+          </div>
+          <div class="dossier-item">
+            <div class="dossier-title">Respondent</div>
+            <p class="dossier-desc">Louie L. Wainwright</p>
+            <span class="dossier-meta">Director, Florida Division of Corrections</span>
+          </div>
+          <div class="dossier-item">
+            <div class="dossier-title">Court</div>
+            <p class="dossier-desc">U.S. Supreme Court</p>
+            <span class="dossier-meta">Washington, D.C.</span>
+          </div>
+          <div class="dossier-item">
+            <div class="dossier-title">Docket</div>
+            <p class="dossier-desc">No. 155</p>
+            <span class="dossier-meta">372 U.S. 335</span>
+          </div>
+          <div class="dossier-item">
+            <div class="dossier-title">Argued</div>
+            <p class="dossier-desc">January 15, 1963</p>
+            <span class="dossier-meta">Oral argument</span>
+          </div>
+          <div class="dossier-item">
+            <div class="dossier-title">Decided</div>
+            <p class="dossier-desc">March 18, 1963</p>
+            <span class="dossier-meta">Unanimous</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mosaic-grid" id="gideon">
+      <div class="mosaic-left">
+        <div class="mosaic-photo-1">
+          <span class="eyebrow">The Defendant</span>
+          <p>An unlikely hero</p>
+        </div>
+        <div class="mosaic-dark-card">
+          <span class="eyebrow">Clarence Earl Gideon</span>
+          <h3>A drifter with an eighth-grade education</h3>
+          <p>Gideon ran away from home when he was in middle school. He spent much of his early adult life as a drifter, in and out of prison for nonviolent crimes.</p>
+          <a href="#opinion" class="btn-red">Read the opinion</a>
+        </div>
+        <div class="mosaic-white-card">
+          <span class="eyebrow">The Charge</span>
+          <h3>Breaking and entering</h3>
+          <p>Gideon was charged with breaking and entering with intent to commit a misdemeanor, which is a felony under Florida law.</p>
+        </div>
+      </div>
+      <div class="mosaic-right-photo">
+        <p class="photo-caption">At trial, Gideon represented himself. He made an opening statement, cross-examined the prosecution's witnesses, presented his own witnesses, declined to testify, and argued his innocence. The jury still found him guilty, and he was sentenced to five years in prison.</p>
+      </div>
+    </section>
+
+    <section class="bottom-feature" id="ruling">
+      <div class="feature-wide-photo">
+        <span class="eyebrow">The Holding</span>
+        <h2>The right to counsel is a fundamental right essential to a fair trial</h2>
+        <p>The Court held that the Sixth Amendment's guarantee of counsel applies to the states through the Due Process Clause of the Fourteenth Amendment. Gideon's trial and conviction without a lawyer violated the Constitution.</p>
+      </div>
+      <div class="feature-side-card">
+        <span class="eyebrow">Unanimous</span>
+        <h3>Betts v. Brady overruled</h3>
+        <a href="#opinion" class="btn-red">See the reasoning</a>
+      </div>
+    </section>
+
+    <section class="opinion-section" id="opinion">
+      <div class="opinion-container">
+        <div class="opinion-header">
+          <h2>The Court's Opinion</h2>
+          <div class="tabs" role="tablist">
+            <button class="tab-btn active" role="tab" aria-selected="true" data-tab="reasoning">Reasoning</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="exchange">Courtroom Exchange</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="betts">Betts v. Brady</button>
+          </div>
+        </div>
+
+        <div class="tab-panel active" id="tab-reasoning" role="tabpanel">
+          <h3>Why the Court overturned Betts</h3>
+          <p>The Court held that the Sixth Amendment's guarantee of counsel is a fundamental right essential to a fair trial and, as such, applies to the states through the Due Process Clause of the Fourteenth Amendment.</p>
+          <p>In overturning <em>Betts</em>, Justice Black wrote that "reason and reflection require us to recognize that in our adversary system of criminal justice, any person haled into court, who is too poor to hire a lawyer, cannot be assured a fair trial unless counsel is provided for him."</p>
+          <p>He added that the "noble ideal" of "fair trials before impartial tribunals in which every defendant stands equal before the law . . . cannot be realized if the poor man charged with crime has to face his accusers without a lawyer to assist him."</p>
+        </div>
+
+        <div class="tab-panel" id="tab-exchange" role="tabpanel">
+          <h3>Gideon asks for a lawyer</h3>
+          <p>Appearing in court without funds and without a lawyer, Gideon asked the court to appoint counsel for him. According to the Supreme Court's opinion, the following exchange took place:</p>
+          <div class="court-dialogue">
+            <p><strong>The COURT:</strong> "Mr. Gideon, I am sorry, but I cannot appoint Counsel to represent you in this case. Under the laws of the State of Florida, the only time the Court can appoint Counsel to represent a Defendant is when that person is charged with a capital offense. I am sorry, but I will have to deny your request to appoint Counsel to defend you in this case."</p>
+            <p><strong>The DEFENDANT:</strong> "The United States Supreme Court says I am entitled to be represented by Counsel."</p>
+          </div>
+          <p>Gideon went on to defend himself at trial, was found guilty, and received a five-year prison sentence.</p>
+        </div>
+
+        <div class="tab-panel" id="tab-betts" role="tabpanel">
+          <h3>The precedent Gideon challenged</h3>
+          <p>The facts in <em>Betts v. Brady</em> (1942) were strikingly like Gideon's. Betts was indicted for robbery in a Maryland state court, told the judge he lacked funds for a lawyer, and asked for one to be appointed. He was told it was not the practice in that county to appoint counsel for poor defendants except in murder and rape cases.</p>
+          <p>Betts was found guilty by a judge and sentenced to eight years in prison. This Court affirmed the denial of relief, holding that refusing to appoint counsel did not necessarily violate the Due Process Clause of the Fourteenth Amendment. Whether it did would depend on the totality of the facts in each case.</p>
+          <p>In <em>Gideon</em>, the Court concluded that because the two cases were so nearly indistinguishable, leaving <em>Betts</em> standing would require rejecting Gideon's claim. "Upon full reconsideration," it held that <em>Betts v. Brady</em> should be overruled.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="sources">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Gideon v. Wainwright</h4>
+          <ul>
+            <li>372 U.S. 335 (1963)</li>
+            <li>Argued January 15, 1963</li>
+            <li>Decided March 18, 1963</li>
+            <li>Certiorari to the Supreme Court of Florida</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#overview">The Case</a></li>
+            <li><a href="#gideon">Clarence Gideon</a></li>
+            <li><a href="#ruling">The Ruling</a></li>
+            <li><a href="#opinion">The Opinion</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Authorities</h4>
+          <ul>
+            <li>U.S. Const. amend. VI</li>
+            <li>U.S. Const. amend. XIV</li>
+            <li><em>Betts v. Brady</em>, 316 U.S. 455 (1942)</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Works Cited</h4>
+          <ul class="mla-list">
+            <li class="mla-item">"Facts and Case Summary: <em>Gideon v. Wainwright</em>." <em>United States Courts</em>, Administrative Office of the U.S. Courts, <a href="https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/sixth-amendment-activities/gideon-v-wainwright/facts-and-case-summary-gideon-v-wainwright" target="_blank" rel="noopener">www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/sixth-amendment-activities/gideon-v-wainwright/facts-and-case-summary-gideon-v-wainwright</a>. Accessed 18 Dec. 2026.</li>
+            <li class="mla-item"><em>Gideon v. Wainwright</em>, 372 U.S. 335 (1963). <em>Justia U.S. Supreme Court Center</em>, <a href="https://supreme.justia.com/cases/federal/us/372/335/" target="_blank" rel="noopener">supreme.justia.com/cases/federal/us/372/335/</a>. Accessed 18 Dec. 2026.</li>
+            <li class="mla-item">"<em>Gideon v. Wainwright</em>." <em>Evolution of Justice in Florida</em>, Supreme Court of Florida Library, <a href="https://supremecourt.flcourts.gov/the-court/library/Evolution-of-Justice-in-Florida/Gideon-v.-Wainwright" target="_blank" rel="noopener">supremecourt.flcourts.gov/the-court/library/Evolution-of-Justice-in-Florida/Gideon-v.-Wainwright</a>. Accessed 18 Dec. 2026.</li>
+            <li class="mla-item">"<em>Gideon v. Wainwright</em>." <em>Supreme Court Case Library</em>, National Constitution Center, <a href="https://constitutioncenter.org/the-constitution/supreme-court-case-library/gideon-v-wainwright" target="_blank" rel="noopener">constitutioncenter.org/the-constitution/supreme-court-case-library/gideon-v-wainwright</a>. Accessed 18 Dec. 2026.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Educational project on <em>Gideon v. Wainwright</em>.</span>
+        <span>Quoted court text is from the published opinion, 372 U.S. 335.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Accordion: one item open at a time
+    document.querySelectorAll('.accordion-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var item = btn.parentElement;
+        var wasActive = item.classList.contains('active');
+        document.querySelectorAll('.accordion-item').forEach(function (i) {
+          i.classList.remove('active');
+          i.querySelector('.accordion-btn').setAttribute('aria-expanded', 'false');
+        });
+        if (!wasActive) {
+          item.classList.add('active');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Tabs
+    document.querySelectorAll('.tab-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.tab-btn').forEach(function (b) {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        document.querySelectorAll('.tab-panel').forEach(function (p) {
+          p.classList.remove('active');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+  </script>
 </body>
 </html>
